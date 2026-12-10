@@ -1,0 +1,255 @@
+1:"$Sreact.fragment"
+2:"/datalink-mydata-demo/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+6:"/datalink-mydata-demo/_next/static/chunks/3ygbkgpjbm6co.js"
+7:I[96261,["$6"],"XmlReader"]
+c:"ViewportBoundary"
+d:I[97367,["$2"],"$c"]
+f:"MetadataBoundary"
+10:I[97367,["$2"],"$f"]
+11:"$Sreact.suspense"
+13:I[68027,[],"default",1]
+:HL["/datalink-mydata-demo/_next/static/chunks/37sea477zy-is.css","style"]
+8:T1b70,<?xml version="1.0" encoding="utf-8"?>
+<!-- Φανταστικά δεδομένα. Πολλά παραστατικά, ακυρώσεις και συνέχεια. -->
+<RequestedDoc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:icls="https://www.aade.gr/myDATA/incomeClassificaton/v1.0" xmlns:ecls="https://www.aade.gr/myDATA/expensesClassificaton/v1.0" xmlns="http://www.aade.gr/myDATA/invoice/v1.0">
+  <continuationToken>
+    <nextPartitionKey>DEMO!PARTITION+1/=</nextPartitionKey>
+    <nextRowKey>DEMO-ROW-0001</nextRowKey>
+  </continuationToken>
+  <invoicesDoc>
+    <invoice>
+      <uid>DEMO0000000000000000000000000000000000A1</uid>
+      <mark>400000000000101</mark>
+      <authenticationCode>DEMO-AUTH-CODE</authenticationCode>
+      <issuer>
+        <vatNumber>012345678</vatNumber>
+        <country>GR</country>
+        <branch>0</branch>
+        <name>ΔΕΙΓΜΑ ΧΑΡΤΙΚΑ &amp; ΣΙΑ Ο.Ε.</name>
+      </issuer>
+      <counterpart>
+        <vatNumber>000000001</vatNumber>
+        <country>GR</country>
+        <branch>0</branch>
+      </counterpart>
+      <paymentMethods>
+        <paymentMethodDetails>
+          <type>3</type>
+          <amount>50.00</amount>
+        </paymentMethodDetails>
+        <paymentMethodDetails>
+          <type>5</type>
+          <amount>129.80</amount>
+          <paymentMethodInfo>30 ημέρες</paymentMethodInfo>
+        </paymentMethodDetails>
+      </paymentMethods>
+      <invoiceHeader>
+        <series>Α</series>
+        <aa>1001</aa>
+        <issueDate>2026-01-15</issueDate>
+        <invoiceType>1.1</invoiceType>
+        <currency>EUR</currency>
+      </invoiceHeader>
+      <invoiceDetails>
+        <lineNumber>1</lineNumber>
+        <itemDescr>Χαρτί Α4 (κιβώτιο)</itemDescr>
+        <quantity>5</quantity>
+        <measurementUnit>1</measurementUnit>
+        <netValue>100.00</netValue>
+        <vatCategory>1</vatCategory>
+        <vatAmount>24.00</vatAmount>
+      </invoiceDetails>
+      <invoiceDetails>
+        <lineNumber>2</lineNumber>
+        <itemDescr>Μελάνι εκτυπωτή</itemDescr>
+        <quantity>1.5</quantity>
+        <measurementUnit>3</measurementUnit>
+        <netValue>45.00</netValue>
+        <vatCategory>1</vatCategory>
+        <vatAmount>10.80</vatAmount>
+      </invoiceDetails>
+      <invoiceSummary>
+        <totalNetValue>145.00</totalNetValue>
+        <totalVatAmount>34.80</totalVatAmount>
+        <totalWithheldAmount>0.00</totalWithheldAmount>
+        <totalFeesAmount>0.00</totalFeesAmount>
+        <totalStampDutyAmount>0.00</totalStampDutyAmount>
+        <totalOtherTaxesAmount>0.00</totalOtherTaxesAmount>
+        <totalDeductionsAmount>0.00</totalDeductionsAmount>
+        <totalGrossValue>179.80</totalGrossValue>
+        <incomeClassification>
+          <icls:classificationType>E3_561_001</icls:classificationType>
+          <icls:classificationCategory>category1_1</icls:classificationCategory>
+          <icls:amount>145.00</icls:amount>
+        </incomeClassification>
+      </invoiceSummary>
+      <qrCodeUrl>https://example.com/qr?q=DEMO&amp;v=1</qrCodeUrl>
+      <downloadingInvoiceUrl>https://example.com/provider/invoice/DEMO-A1</downloadingInvoiceUrl>
+    </invoice>
+    <invoice>
+      <uid>DEMO0000000000000000000000000000000000A2</uid>
+      <mark>400000000000102</mark>
+      <issuer>
+        <vatNumber>087654321</vatNumber>
+        <country>GR</country>
+        <branch>2</branch>
+        <name>ΔΕΙΓΜΑ ΣΥΜΒΟΥΛΕΥΤΙΚΗ Μ.Ι.Κ.Ε.</name>
+      </issuer>
+      <counterpart>
+        <vatNumber>000000001</vatNumber>
+        <country>GR</country>
+        <branch>0</branch>
+      </counterpart>
+      <paymentMethods>
+        <paymentMethodDetails>
+          <type>6</type>
+          <amount>1040.00</amount>
+        </paymentMethodDetails>
+      </paymentMethods>
+      <invoiceHeader>
+        <series>ΤΠΥ</series>
+        <aa>57</aa>
+        <issueDate>2026-01-20</issueDate>
+        <invoiceType>2.1</invoiceType>
+        <currency>EUR</currency>
+      </invoiceHeader>
+      <invoiceDetails>
+        <lineNumber>1</lineNumber>
+        <itemDescr>Συμβουλευτικές υπηρεσίες</itemDescr>
+        <netValue>1000.00</netValue>
+        <vatCategory>1</vatCategory>
+        <vatAmount>240.00</vatAmount>
+        <withheldAmount>200.00</withheldAmount>
+        <withheldPercentCategory>3</withheldPercentCategory>
+      </invoiceDetails>
+      <invoiceSummary>
+        <totalNetValue>1000.00</totalNetValue>
+        <totalVatAmount>240.00</totalVatAmount>
+        <totalWithheldAmount>200.00</totalWithheldAmount>
+        <totalFeesAmount>0.00</totalFeesAmount>
+        <totalStampDutyAmount>0.00</totalStampDutyAmount>
+        <totalOtherTaxesAmount>0.00</totalOtherTaxesAmount>
+        <totalDeductionsAmount>0.00</totalDeductionsAmount>
+        <totalGrossValue>1040.00</totalGrossValue>
+      </invoiceSummary>
+    </invoice>
+    <invoice>
+      <uid>DEMO0000000000000000000000000000000000A3</uid>
+      <mark>400000000000103</mark>
+      <cancelledByMark>400000000000110</cancelledByMark>
+      <issuer>
+        <vatNumber>012345678</vatNumber>
+        <country>GR</country>
+        <branch>0</branch>
+        <name>ΔΕΙΓΜΑ ΧΑΡΤΙΚΑ &amp; ΣΙΑ Ο.Ε.</name>
+      </issuer>
+      <invoiceHeader>
+        <series>ΔΑ</series>
+        <aa>88</aa>
+        <issueDate>2026-01-21</issueDate>
+        <invoiceType>9.3</invoiceType>
+      </invoiceHeader>
+      <invoiceDetails>
+        <lineNumber>1</lineNumber>
+        <itemDescr>Χαρτί Α4 (κιβώτιο)</itemDescr>
+        <quantity>10</quantity>
+        <measurementUnit>1</measurementUnit>
+        <netValue>0.00</netValue>
+        <vatCategory>8</vatCategory>
+        <vatAmount>0.00</vatAmount>
+      </invoiceDetails>
+      <invoiceSummary>
+        <totalNetValue>0.00</totalNetValue>
+        <totalVatAmount>0.00</totalVatAmount>
+        <totalWithheldAmount>0.00</totalWithheldAmount>
+        <totalFeesAmount>0.00</totalFeesAmount>
+        <totalStampDutyAmount>0.00</totalStampDutyAmount>
+        <totalOtherTaxesAmount>0.00</totalOtherTaxesAmount>
+        <totalDeductionsAmount>0.00</totalDeductionsAmount>
+        <totalGrossValue>0.00</totalGrossValue>
+      </invoiceSummary>
+    </invoice>
+  </invoicesDoc>
+  <cancelledInvoicesDoc>
+    <cancelledInvoice>
+      <invoiceMark>400000000000103</invoiceMark>
+      <cancellationMark>400000000000110</cancellationMark>
+      <cancellationDate>2026-01-22</cancellationDate>
+    </cancelledInvoice>
+    <cancelledInvoice>
+      <invoiceMark>400000000000050</invoiceMark>
+      <cancellationMark>400000000000111</cancellationMark>
+      <cancellationDate>2026-01-23</cancellationDate>
+    </cancelledInvoice>
+  </cancelledInvoicesDoc>
+  <expensesClassificationsDoc>
+    <expensesInvoiceClassification>
+      <invoiceMark>400000000000050</invoiceMark>
+      <classificationMark>400000000000120</classificationMark>
+    </expensesInvoiceClassification>
+  </expensesClassificationsDoc>
+</RequestedDoc>
+9:T783,<?xml version="1.0" encoding="utf-8"?>
+<!-- Φανταστικά δεδομένα. Ένα παραστατικό με μία γραμμή, χωρίς PDF και χωρίς συνέχεια. -->
+<RequestedDoc xmlns="http://www.aade.gr/myDATA/invoice/v1.0">
+  <invoicesDoc>
+    <invoice>
+      <uid>DEMO0000000000000000000000000000000000B1</uid>
+      <mark>400000000000201</mark>
+      <issuer>
+        <vatNumber>001234567</vatNumber>
+        <country>GR</country>
+        <branch>0</branch>
+        <name>ΔΕΙΓΜΑ ΤΡΟΦΙΜΑ Α.Ε.</name>
+      </issuer>
+      <counterpart>
+        <vatNumber>000000001</vatNumber>
+        <country>GR</country>
+        <branch>0</branch>
+      </counterpart>
+      <paymentMethods>
+        <paymentMethodDetails>
+          <type>7</type>
+          <amount>22.60</amount>
+        </paymentMethodDetails>
+      </paymentMethods>
+      <invoiceHeader>
+        <series>0</series>
+        <aa>0042</aa>
+        <issueDate>2026-02-03</issueDate>
+        <invoiceType>1.1</invoiceType>
+        <currency>EUR</currency>
+      </invoiceHeader>
+      <invoiceDetails>
+        <lineNumber>1</lineNumber>
+        <itemDescr>Καφές φίλτρου 1kg</itemDescr>
+        <quantity>2</quantity>
+        <measurementUnit>1</measurementUnit>
+        <netValue>20.00</netValue>
+        <vatCategory>2</vatCategory>
+        <vatAmount>2.60</vatAmount>
+      </invoiceDetails>
+      <invoiceSummary>
+        <totalNetValue>20.00</totalNetValue>
+        <totalVatAmount>2.60</totalVatAmount>
+        <totalWithheldAmount>0.00</totalWithheldAmount>
+        <totalFeesAmount>0.00</totalFeesAmount>
+        <totalStampDutyAmount>0.00</totalStampDutyAmount>
+        <totalOtherTaxesAmount>0.00</totalOtherTaxesAmount>
+        <totalDeductionsAmount>0.00</totalDeductionsAmount>
+        <totalGrossValue>22.60</totalGrossValue>
+      </invoiceSummary>
+    </invoice>
+  </invoicesDoc>
+</RequestedDoc>
+5:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","header",null,{"className":"border-b border-line bg-surface","children":["$","div",null,{"className":"mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-3","children":[["$","span",null,{"className":"font-semibold","children":"Εισερχόμενα Παραστατικά"}],["$","div",null,{"className":"flex items-center gap-4 text-sm","children":["$","span",null,{"className":"rounded bg-accent-soft px-2 py-0.5 font-medium text-accent","children":"Δοκιμαστική σελίδα"}]}]]}]}],["$","main",null,{"className":"mx-auto w-full max-w-5xl flex-1 px-4 py-8","children":[["$","h1",null,{"className":"text-2xl font-semibold","children":"Ανάγνωση παραστατικών myDATA"}],["$","p",null,{"className":"mt-2 max-w-prose text-muted","children":"Διάλεξε ένα δείγμα ή επικόλλησε μια απάντηση του myDATA σε XML, για να δεις πώς τη διαβάζει η εφαρμογή. Τα δείγματα είναι φανταστικά. Ό,τι επικολλάς μένει στον browser σου."}],["$","$L7",null,{"samples":[{"label":"Τρία παραστατικά","xml":"$8"},{"label":"Ένα παραστατικό","xml":"$9"},{"label":"Σφάλμα από την ΑΑΔΕ","xml":"<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!-- Σφάλμα που έρχεται με HTTP 200 (τεκμηρίωση §7.2). -->\n<ResponseDoc xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">\n  <response>\n    <errors>\n      <error>\n        <message>Δοκιμαστικό μήνυμα σφάλματος</message>\n        <code>102</code>\n      </error>\n    </errors>\n    <statusCode>ValidationError</statusCode>\n  </response>\n</ResponseDoc>\n"}]}]]}]],["$La"],"$Lb"]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/datalink-mydata-demo/_next/static/chunks/37sea477zy-is.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/datalink-mydata-demo/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"el","className":"RijGcW_variable h-full antialiased","children":["$","body",null,{"className":"flex min-h-full flex-col","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"-YCNSNBSEObB4dLa6Z2ZD"}
+14:I[97367,["$2"],"OutletBoundary"]
+a:["$","script","script-0",{"src":"/datalink-mydata-demo/_next/static/chunks/3ygbkgpjbm6co.js","async":true,"nonce":"$undefined"}]
+b:["$","$L14",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+16:I[27201,["$2"],"IconMark"]
+12:[["$","title","0",{"children":"Εισερχόμενα Παραστατικά"}],["$","meta","1",{"name":"description","content":"Παραστατικά από το myDATA, μαζεμένα σε ένα μέρος."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/datalink-mydata-demo/icon.svg?icon.0x9a6hyjhsrbu.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","4",{}]]
+15:null

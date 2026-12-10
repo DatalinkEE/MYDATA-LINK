@@ -1,0 +1,3 @@
+:HL["/datalink-mydata-demo/_next/static/chunks/37sea477zy-is.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"-YCNSNBSEObB4dLa6Z2ZD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
